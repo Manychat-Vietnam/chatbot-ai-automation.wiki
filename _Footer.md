@@ -1,0 +1,1 @@
+Bản quyền thuộc [Manychat Việt Nam](https://Manychat.com.vn) & [Repu Digital](https://repu.vn)
